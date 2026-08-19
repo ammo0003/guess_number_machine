@@ -4,12 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guess The Number Machine</title>
-    <script src="guess_machine.js"></script>
+    <script src="guess_machine.js" defer></script>
 </head>
 <body>
     <h1>Welcome Little One, Guess The Number I am Thinking of</h1>
-    <form>
-        <label for="quantity"> Write Number between 0 and 100:</label>
-        <input type="number" id="quantity" name="quantity" min="0" max="100">
-    </form>
+    <input class="user_input" type="number" id="quantity" name="quantity" min="0" max="100">
+    <button type="button" class="submit_button">Guess me!</button>
+    <p class="feedback"></p>
 </html>
