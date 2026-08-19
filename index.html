@@ -5,10 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Guess The Number Machine</title>
     <script src="guess_machine.js" defer></script>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="icon" href="star.png">
 </head>
 <body>
-    <h1>Welcome Little One, Guess The Number I am Thinking of</h1>
-    <input class="user_input" type="number" id="quantity" name="quantity" min="0" max="100">
-    <button type="button" class="submit_button">Guess me!</button>
-    <p class="feedback"></p>
+    <div class="game">
+        <div class="page_title">
+                <h1>Welcome Little One</h1>
+                <h2> Guess The Number I am Thinking of</h2>
+            </div>
+            
+            <div class="start">
+                <input class="user_input" type="number" min="0" max="100">
+                <button type="button" class="submit_button">Submit</button>
+            </div>
+        <p class="feedback"></p>
+    </div>
+            
+    
+
+    <audio class="victory" src="Star_audio.mp3" preload="auto"></audio>
+
+    <div class="celebration">
+        <h2 class="luke">LUKEEEE</h2>
+        <h1 class="number_correct">I AM YOUR NUMBER</h1>
+        <img class="celebration_gif"
+            src="Star Wars Sport GIF by NBA.gif"
+            alt="stormtroopers dancin">
+        <p class="force_message">THE FORCE IS STRONG WITHIN YOU</p>
+        <button class="restart">PLAY AGAIN</button>
+    </div>
+    </body>
 </html>
